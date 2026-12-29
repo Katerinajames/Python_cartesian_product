@@ -1,7 +1,7 @@
-colors = ['black', 'white']
-sizes = ['S', 'M', 'L']
-tshirts=[((color,size) for color in colors for size in sizes)]
+colors = ["black", "white"]
+sizes = ["S", "M", "L"]
 
-for color in colors:
-	for size in sizes:
-		print(color,size)
+tshirts = [(color, size) for color in colors for size in sizes]
+
+for color, size in tshirts:
+    print(color, size)
